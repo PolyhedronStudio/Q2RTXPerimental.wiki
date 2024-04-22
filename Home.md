@@ -1,4 +1,4 @@
-# Quake II RTXPerimental Wiki:
+# Quake II RTXPerimental Wiki
 ## What is Quake II RTXPerimental?
 Quake II RTXPerimental is my 'playing field', taking Q2RTX, and attempt to gradually add various modern features, as well as overall structural changes/improvements to the code. In doing so, there will be a point in time where it stops serving a somewhat Quake 2 game code, while intending to replace it by a more generic game template itself.
 ## Who is it for?
