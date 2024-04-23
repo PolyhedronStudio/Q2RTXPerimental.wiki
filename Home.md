@@ -7,6 +7,3 @@ As you can probably tell by the previous section, it is intended for people who'
 This entirely depends on if you feel any of the changes made so far are all you need in comparison to the vanilla Q2RTXP project. As well as accepting that it is a continuously changing code base for a long time to come. Including also possibly unknown bugs. When found and reported as an issue however, I'll try to work them out. It goes without saying that a friendly warm PR is entirely welcome also.
 ## Where do I start?
 The active branch for starting a project or any maintenance such as submitting additional features, and/or bug fixes, is the development branch. It will always contain the latest features and be considerd as testing. There are also version tagged releases available, which come the necessary content data in order to properly run the binaries with.
-
-## TODO:
-Actually categorize some topics, including also entities and adding respective wiki page for how to use them.
