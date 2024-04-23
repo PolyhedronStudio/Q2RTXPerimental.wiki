@@ -1,4 +1,3 @@
-## New Q2RTXPerimental Features:
 This page is not an **actual list** of all  _features_. Instead it is a list of documented **newly** added _features_. 
 
 ## Collision Model Materials:
