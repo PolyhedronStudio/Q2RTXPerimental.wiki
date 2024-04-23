@@ -1,5 +1,5 @@
-# New Q2RTXPerimental Features:
-The following is not a list of all **actual** _features_, but instead a list of documented **newly** added _features_ instead. 
+## New Q2RTXPerimental Features:
+This page is not an **actual list** of all  _features_. Instead it is a list of documented **newly** added _features_. 
 
 ## Collision Model Materials:
 The ``Collision Model Materials`` are separated from the ``Refresh Materials`` and target the physical contact influences between entities and the specific material. By default the suggested BSP compiling toolchain, ericw-tools development branch, allows for each texture to have its own ``.json_wal``  companion in order to compliment non '.wal' textures with. (For ericw-tools it allows us to store content/surface flags with that normally would reside in the ``.wal``).
